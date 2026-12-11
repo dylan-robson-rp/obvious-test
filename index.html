@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reminders</title>
+  </head>
+  <body>
+    <main class="app">
+      <h1>Reminders</h1>
+
+      <div id="banner" class="banner hidden" role="status"></div>
+
+      <form id="reminder-form" aria-label="Create a reminder">
+        <div class="field">
+          <label for="title">Title</label>
+          <input id="title" name="title" type="text" placeholder="What should you remember?" autocomplete="off" />
+          <p id="title-error" class="field-error hidden" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="due">Due</label>
+          <input id="due" name="due" type="datetime-local" />
+          <p id="due-error" class="field-error hidden" role="alert"></p>
+        </div>
+        <button type="submit">Add reminder</button>
+      </form>
+
+      <section aria-label="Reminders">
+        <h2>Your reminders</h2>
+        <p id="empty-state" class="empty-state">No reminders yet. Add one above to get started.</p>
+        <ul id="reminder-list" class="reminder-list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
