@@ -1,3 +1,4 @@
+import "./style.css";
 import { createReminderStore } from "./store";
 import { startScheduler } from "./scheduler";
 import { deliver, requestPermission } from "./notifications";
